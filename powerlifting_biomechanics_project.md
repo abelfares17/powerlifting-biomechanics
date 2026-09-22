@@ -181,26 +181,31 @@ l'optimisation** plutôt qu'être codée comme une valeur cible arbitraire.
 Une grandeur importante pourra être le taux d'utilisation d'une
 articulation :
 
-\[ U_j(t) = `\frac{|\tau_j(t)|}{\tau^{max}_j(q_j,\dot{q}_j)}`{=tex} \]
+$$
+U_j(t) = \frac{|\tau_j(t)|}{\tau^{\max}_j(q_j, \dot{q}_j)}
+$$
 
 où :
 
--   (`\tau`{=tex}\_j(t)) est le moment demandé à l'articulation ;
--   (`\tau`{=tex}\^{max}\_j) représente la capacité estimée du lifter
+-   $\tau_j(t)$ est le moment demandé à l'articulation ;
+-   $\tau^{\max}_j$ représente la capacité estimée du lifter
     dans cette configuration et à cette vitesse.
 
 Une définition possible de l'efficacité pour la performance serait alors
 de réduire le **bottleneck mécanique maximal** :
 
-\[ `\min `{=tex}`\max`{=tex}\_{j,t} U_j(t) \]
+$$
+\min \max_{j,t} U_j(t)
+$$
 
 ou, dans une formulation différente, de maximiser la charge déplaçable
 sans dépasser les capacités du lifter.
 
 Une fonction de coût plus complète pourrait combiner :
 
-\[ J = w_1 J\_{capacity} + w_2 J\_{balance} + w_3 J\_{spine} + w_4
-J\_{barpath} + w_5 J\_{stability} + w_6 J\_{deviation} \]
+$$
+J = w_1 J_{\text{capacity}} + w_2 J_{\text{balance}} + w_3 J_{\text{spine}} + w_4 J_{\text{barpath}} + w_5 J_{\text{stability}} + w_6 J_{\text{deviation}}
+$$
 
 avec :
 
@@ -517,11 +522,15 @@ C'est probablement le premier objectif réellement différenciant.
 
 À partir de :
 
-\[ q\_{observed}(t) \]
+$$
+q_{\text{observed}}(t)
+$$
 
 rechercher :
 
-\[ q\_{alternative}(t) \]
+$$
+q_{\text{alternative}}(t)
+$$
 
 qui reste proche du mouvement observé mais améliore certains critères
 mécaniques.
