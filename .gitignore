@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local datasets and generated artifacts
+data/raw/*
+data/interim/*
+data/processed/*
+data/annotations/*
+artifacts/
+outputs/
+
+# Keep directory placeholders
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/annotations/.gitkeep
+
