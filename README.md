@@ -31,3 +31,10 @@ ou prescrire une technique optimale.
 Voir [`docs/architecture.md`](docs/architecture.md) pour les responsabilités
 et le sens des dépendances.
 
+## Protocoles et évolution du modèle
+
+- [`docs/video_annotation_protocol.md`](docs/video_annotation_protocol.md) :
+  sélection, préparation et annotation des vidéos de squat ;
+- [`docs/model_evolution.md`](docs/model_evolution.md) : modèle actuel,
+  améliorations possibles, faisabilité et données requises.
+

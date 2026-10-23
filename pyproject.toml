@@ -7,6 +7,11 @@ name = "powerlifting-biomechanics"
 version = "0.1.0"
 description = "Analyse cinématique et biomécanique de mouvements de powerlifting"
 requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "scipy>=1.11",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]

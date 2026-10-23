@@ -30,6 +30,23 @@ class Point2D:
     def from_dict(cls, data: Dict[str, Any]) -> Point2D:
         return cls(x=float(data["x"]), y=float(data["y"]))
 
+        # 1. Addition : Point + Point ou Point + Vector
+    def __add__(self, other: Point2D) -> Point2D:
+        return Point2D(self.x + other.x, self.y + other.y)
+
+    # 2. Soustraction : Point - Point
+    def __sub__(self, other: Point2D) -> Point2D:
+        return Point2D(self.x - other.x, self.y - other.y)
+
+    # 3. Multiplication par un scalaire à droite : Point * 2.5
+    def __mul__(self, scalar: float) -> Point2D:
+        return Point2D(self.x * scalar, self.y * scalar)
+
+    # 4. Multiplication par un scalaire à gauche : 2.5 * Point (votre cas !)
+    def __rmul__(self, scalar: float) -> Point2D:
+        return self.__mul__(scalar)
+
+
 
 @dataclass(frozen=True)
 class Vector2D:
