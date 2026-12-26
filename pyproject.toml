@@ -4,13 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "powerlifting-biomechanics"
-version = "0.1.0"
-description = "Analyse cinématique et biomécanique de mouvements de powerlifting"
+version = "0.2.0"
+description = "Monocular computer vision, constrained inverse kinematics, and counterfactual biomechanics for squat analysis"
 requires-python = ">=3.11"
 dependencies = [
     "matplotlib>=3.8",
     "numpy>=1.26",
+    "opencv-contrib-python>=4.9",
     "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+pose = [
+    "ultralytics>=8.3",
 ]
 
 [tool.setuptools.packages.find]

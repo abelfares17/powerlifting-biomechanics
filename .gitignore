@@ -14,17 +14,35 @@ htmlcov/
 .idea/
 .vscode/
 
-# Local datasets and generated artifacts
+# Secrets & local environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Private application materials & scratch exports
+application_*/
+
+# Local datasets, videos, model weights, and generated artifacts
 data/raw/*
 data/interim/*
 data/processed/*
 data/annotations/*
+data/reference/models/
 artifacts/
 outputs/
+*.mp4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.pt
+*.onnx
 
 # Keep directory placeholders
 !data/raw/.gitkeep
 !data/interim/.gitkeep
 !data/processed/.gitkeep
 !data/annotations/.gitkeep
+!data/reference/.gitkeep
 
